@@ -17,6 +17,14 @@ A full-stack learning management system (LMS) combining real-time collaboration,
 
 ---
 
+## Architecture
+
+One Next.js app serves students, teachers and admins and stores its data in MongoDB through Prisma. Clerk handles sign-in, Stripe payments, Liveblocks live documents, UploadThing file uploads and Groq the AI features. Stripe and Clerk report back through webhooks, which enroll students and keep users in sync.
+
+![Learn Sphere architecture: the Next.js app, its AI, real-time, upload, auth and payment services, webhook handlers and MongoDB](docs/images/architecture.png)
+
+---
+
 ## Tech stack
 
 **Frontend**
